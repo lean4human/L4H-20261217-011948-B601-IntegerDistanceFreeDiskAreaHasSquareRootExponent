@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011948-B601-IntegerDistanceFreeDiskAreaHasSquareRootExponent",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "15d2a0db643755576c269a099126211a0a4fbb1c28b327fce95be18e5b11a046",
+      "source": {
+        "revision": "197d69f2af3bcfe4cee07a8f6168582c0f3eeb45",
+        "path": "README.md",
+        "sha256": "91f8a902083893d35be5d82e32429d3754276e076a6b4e096df2d481beefe7ec",
+        "authors": [
+          "Przemek Chojecki"
+        ],
+        "locator": "A Poisson–Bessel Kernel Bound for Planar Sets Avoiding Integer Distances (27 April 2026), Theorem 1.1, p. 1, second display, and Section 6, p. 6, final display. This gives the asymptotic exponent for Erdős Problem 953.",
+        "prior_credit": "Erdős Problems credits Paul Erdős and András Sárközy for the area question. Goenka and Moore also credit Ronald Graham. Sárközy supplied the point construction underlying the area lower bound. Vjekoslav Kovač suggested square-root scale. Przemek Chojecki proved the upper bound and stated the resulting exponent. Nat Sothanaphan simplified the upper-bound proof. Allen Graham Hart formalized the upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $M(r)$ be the supremum of the two-dimensional Lebesgue measures $\\lambda_2(A)$ of admissible subsets $A$ of the open disk $B(0,r)$ in the Euclidean plane. The growth exponent is one half, that is, $M(r)=r^{1/2+o(1)}$ as $r\\to\\infty$. Explicitly, for every $\\varepsilon>0$ there is $R>1$ such that for all real $r\\ge R$,\n$$\nr^{1/2-\\varepsilon}\\le M(r)\\le r^{1/2+\\varepsilon}.\n$$",
+          "title": "The growth exponent for area in Erdős Problem 953",
+          "value": "Formalizing the asymptotic exponent specifies both power bounds on the supremum of Lebesgue areas in a disk and gives a Lean target for combining the measurable upper bound with Sárközy’s lower-bound construction."
+        },
+        "zh": {
+          "statement": "在欧氏平面中，令 $M(r)$ 为开圆盘 $B(0,r)$ 内所有合格子集 $A$ 的二维勒贝格测度 $\\lambda_2(A)$ 的上确界。其增长指数为二分之一，即当 $r\\to\\infty$ 时，$M(r)=r^{1/2+o(1)}$。具体而言，对每个 $\\varepsilon>0$，都存在 $R>1$，使得对所有实数 $r\\ge R$，\n$$\nr^{1/2-\\varepsilon}\\le M(r)\\le r^{1/2+\\varepsilon}.\n$$",
+          "title": "埃尔德什第 953 题的圆盘内面积增长指数",
+          "value": "形式化这一增长指数，可以明确圆盘内勒贝格面积上确界的两侧幂次界，并为结合可测集上界和 Sárközy 的下界构造提供统一的 Lean 目标。"
+        }
+      }
+    }
+  }
 }
